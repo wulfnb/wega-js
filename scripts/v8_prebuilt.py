@@ -21,7 +21,7 @@ def prepare(target=None, environment=None, opener=urllib.request.urlopen):
         details = subprocess.check_output(['rustc', '-vV'], text=True)
         target = next(line.removeprefix('host: ') for line in details.splitlines() if line.startswith('host: '))
     checksums = {}
-    for line in (ROOT / 'engines/vendor/deno/V8-PREBUILT-SHA256SUMS').read_text().splitlines():
+    for line in (ROOT / 'vendor/deno/V8-PREBUILT-SHA256SUMS').read_text().splitlines():
         checksum, name = line.split()
         if name.endswith(f'{target}.a.gz') or name.endswith(f'{target}.lib.gz') or name.endswith(f'{target}.rs'):
             checksums[name] = checksum
@@ -35,7 +35,7 @@ def prepare(target=None, environment=None, opener=urllib.request.urlopen):
         return environment
     except (urllib.error.URLError, TimeoutError, OSError) as error:
         print(f'V8 upstream download unavailable ({error}); verifying repository mirror.', flush=True)
-    repository = environment.get('GITHUB_REPOSITORY', 'wulfnb/wega')
+    repository = environment.get('GITHUB_REPOSITORY', 'wulfnb/wega-js')
     mirror = f'https://github.com/{repository}/releases/download/{TAG}'
     directory = Path(tempfile.mkdtemp(prefix='wega-v8-mirror-'))
     assets = directory / f'v{VERSION}'

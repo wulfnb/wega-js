@@ -1,0 +1,8 @@
+wega-js — Copyright 2026 Noufal Babu A S and contributors
+
+Licensed under the Mozilla Public License, Version 2.0; see LICENSE or
+https://mozilla.org/MPL/2.0/. Part of Wega: https://github.com/wulfnb/wega
+
+vendor/deno holds pinned copies of the Deno crates (MIT) and their patches. V8 is BSD-3-Clause;
+see vendor/v8-notices/LICENSE. The event, fetch and cookie adapters in adapters/v8 retain the
+original MIT source headers.
