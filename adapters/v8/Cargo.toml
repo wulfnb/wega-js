@@ -19,7 +19,7 @@ serde = { version = "1", features = ["derive"] }
 url = "2.5"
 sha2 = "0.11"
 deno_webidl = "=0.260.0"
-deno_web = "=0.291.0"
+deno_web = "=0.293.0"
 deno_fetch = "=0.284.0"
 deno_websocket = "=0.265.0"
 deno_webstorage = "=0.255.0"
