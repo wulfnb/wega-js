@@ -4372,9 +4372,9 @@ dependencies = [
 
 [[package]]
 name = "sys_traits"
-version = "0.1.30"
+version = "0.1.31"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f59db1be6a6859fdefae8eff155514647ed5a9880d5895153a4aeb2b4da83a32"
+checksum = "1ac1a90ddb66f41a92fb9d5d68f37d7aeea4b85f237f7d5907f5facaefb0b454"
 dependencies = [
  "junction 2.1.0",
  "libc",
@@ -4384,9 +4384,9 @@ dependencies = [
 
 [[package]]
 name = "sys_traits_macros"
-version = "0.1.0"
+version = "0.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "181f22127402abcf8ee5c83ccd5b408933fec36a6095cf82cda545634692657e"
+checksum = "64b6c7769b32587a0be8d1f57930fe23ae786dfefc7818bfdcaabf68223e081d"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -4592,9 +4592,9 @@ checksum = "fd3ca314f692efd6c868f8408f53fe444634a845f96c028b97d35f6a1f79f0ee"
 
 [[package]]
 name = "tokio"
-version = "1.55.0"
+version = "1.55.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ecb21a858e7bdbe77dd1bc4a733743458aa1264d26f127ee7de297c57de2af1e"
+checksum = "a24fcb985fb3225094813ef0a31bf46ac93c9cae3c875f0930cf111b55c347ec"
 dependencies = [
  "bytes",
  "libc",
