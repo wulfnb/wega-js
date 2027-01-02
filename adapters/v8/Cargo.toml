@@ -8,9 +8,9 @@ publish = false
 description = "Wega's V8/Deno script runtime adapter: script host, ops, extensions, module loader, snapshot generation"
 
 [dependencies]
-wega-network = { git = "https://github.com/wulfnb/wega-foundation", tag = "v0.1.1" }
-wega-protocol = { git = "https://github.com/wulfnb/wega-foundation", tag = "v0.1.1" }
-wega-security = { git = "https://github.com/wulfnb/wega-foundation", tag = "v0.1.1" }
+wega-network = { git = "https://github.com/wulfnb/wega-foundation", tag = "v0.1.2" }
+wega-protocol = { git = "https://github.com/wulfnb/wega-foundation", tag = "v0.1.2" }
+wega-security = { git = "https://github.com/wulfnb/wega-foundation", tag = "v0.1.2" }
 deno_core = "=0.413.0"
 deno_error = "=0.7.1"
 tokio = {version="1",features=["rt","time","net","sync"]}
